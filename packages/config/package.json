@@ -1,0 +1,8 @@
+
+{
+  "name": "@teamos/config",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared development configurations for TeamOS"
+}
