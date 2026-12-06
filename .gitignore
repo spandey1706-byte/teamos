@@ -52,3 +52,8 @@ desktop.ini
 
 # Miscellaneous
 *.pem
+
+# AI coding agent local skills
+apps/api/.agents/
+apps/api/.claude/
+apps/api/.windsurf/
